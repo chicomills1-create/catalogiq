@@ -1,0 +1,345 @@
+# CatalogIQ — Full Site Content (llms-full.txt)
+
+Canonical domain: https://catalogiqhq.com/
+Brand name: CatalogIQ
+Operator: CatalogIQ is an e-commerce catalog service operated as a brand of Apex Grid Engineering PLLC.
+Contact: info@catalogiqhq.com
+Founder: Jeremy "Chico" Mills — Founder & CEO (serial entrepreneur, USAF veteran), per the homepage founder block.
+Site tagline: "Make Every Product Listing Count" / "Messy catalog. Meet clear intelligence."
+Stage: merchant pilot (pilot pricing; pilot service).
+
+IMPORTANT — DOMAIN: This CatalogIQ is the one at catalogiqhq.com. See the
+brand-disambiguation note in this build folder for other unrelated services
+that share the "CatalogIQ" name.
+
+## Brand summary
+
+CatalogIQ is an e-commerce catalog service. It turns supplier spreadsheets
+(CSV/XLSX) into polished, store-ready product listings: normalised titles,
+short and long descriptions, SEO titles and meta descriptions, tags, and
+category mapping.
+
+The homepage describes CatalogIQ as "the product intelligence workspace" and
+as a service "made for merchant operators": it bridges the gap between
+scattered SKU data and store-ready listings by preserving the facts supplied
+by merchants while drafting copy that reads like a brand rather than a
+warehouse export.
+
+CatalogIQ sells listing production. Per its terms, CatalogIQ does not
+guarantee search ranking, traffic, conversion, or sales.
+
+## What CatalogIQ does, step by step
+
+1. Bring the product facts. The merchant supplies product data — SKU, product
+   name, material, dimensions, features, and known attributes — imported from
+   a structured catalog (supplier spreadsheets in CSV/XLSX form) or entered
+   manually.
+2. CatalogIQ drafts the listing. From the merchant's own supplied data,
+   CatalogIQ produces:
+   - Normalised product titles
+   - Short descriptions
+   - Long descriptions
+   - SEO titles and meta descriptions
+   - Tags
+   - Category mapping for the merchant's store
+3. Completeness is checked field by field. Missing fields are flagged in a
+   catalog completeness report for the merchant to fill; they are never
+   guessed or filled in (see the fact-lock rule below).
+4. The merchant reviews and approves. Drafting happens in the merchant's
+   workspace, with a batch approval queue on the Growth plan. Nothing
+   publishes without merchant review and approval. Approving content and
+   authorizing publication are separate acts, and nothing is published
+   without the merchant's publication authorization.
+5. Delivery or publishing. Approved listings are delivered as a platform-ready
+   CSV download for any store that imports CSV, or published through direct
+   store-connect publishing for Shopify at pilot (see Delivery formats).
+6. Refresh runs keep the catalog current. Depending on the plan, CatalogIQ
+   runs monthly refresh runs (Starter), weekly refresh runs (Growth), or
+   scheduled refresh with multiple supplier feeds (Scale) from the merchant's
+   supplier sheets.
+
+The homepage also includes an interactive listing lab (the "workbench"):
+a local, rules-based demonstration — not a connected AI model or live
+platform integration — where a visitor can enter a product name, SKU, known
+product details, and a category, choose a writing voice (Clean, Bold, or
+Technical), and preview a draft product description, an SEO title and meta
+description, or a short listing. Entries in the listing lab stay on the
+visitor's own device and are not transmitted. All demo output must be edited
+and verified before use.
+
+## The fact-lock rule
+
+Fact lock is CatalogIQ's core rule:
+
+- Every factual product attribute — material, dimensions, compatibility,
+  certifications — is taken only from merchant-supplied data.
+- Drafting changes the wording, never the facts. Fixed specifications stay
+  intact while copy is drafted, including across multiple writing tones.
+- Missing fields are flagged in a completeness report for the merchant to
+  fill. They are never invented, guessed, or filled in.
+- The merchant reviews and approves every listing and remains responsible
+  for the accuracy and legality of all product claims in their store.
+- Regulated claims — including health, safety, food, children's products,
+  electrical or chemical claims — require the merchant's explicit
+  attestation before publication. (The llms.txt summary states this as:
+  regulated claims require explicit merchant attestation.)
+- Errors faithfully reproduced from the merchant's own source data are not
+  CatalogIQ defects; errors CatalogIQ introduces are CatalogIQ's to cure.
+
+Homepage wording of the same rule: "CatalogIQ never invents a product
+attribute" and "Missing facts flagged — never invented."
+
+## Delivery formats and platform support
+
+- Platform-ready CSV download: for any store or platform that imports a
+  product CSV. This is the delivery route on the Starter plan and is included
+  as platform-ready file delivery on Growth.
+- Shopify store-connect (pilot): direct store-connect publishing for Shopify
+  at pilot, included on the Growth and Scale plans. Approved listings are
+  published to the merchant's connected Shopify store only after the merchant
+  approves them.
+- If a merchant connects a store, CatalogIQ uses only the access needed to
+  deliver and publish approved listings. The merchant can revoke that access
+  at any time in their own store admin; on cancellation, connection
+  credentials are deleted.
+- Additional platform field maps are added on pilot demand and are only
+  listed on the site once they are real and verified.
+
+## Pricing (pilot)
+
+All pricing below is pilot pricing. Per the terms, pilot pricing is test
+pricing and may be revised for new terms with notice; a merchant's current
+paid term is honoured as sold. Subscriptions renew monthly until canceled.
+
+### Starter — $99/mo
+- Up to 500 active SKUs (llms.txt: up to 500 SKUs)
+- For a small catalog with steady updates
+- Monthly refresh run from your supplier sheets
+- Platform-ready CSV download
+- 1 brand-voice profile
+- Catalog completeness report
+
+### Growth — $199/mo
+- Up to 2,500 active SKUs (llms.txt: up to 2,500 SKUs, Shopify connect)
+- For shops that take in supplier products regularly
+- Weekly refresh runs
+- Platform-ready file delivery + Shopify store-connect (pilot)
+- 3 brand-voice profiles
+- Batch approval queue — nothing publishes unapproved
+
+### Scale — $399/mo
+- Up to 10,000 active SKUs (llms.txt: up to 10,000 SKUs)
+- For large and multi-feed catalogs
+- Multiple supplier feeds
+- Scheduled refresh + Shopify store-connect (pilot)
+- Per-store category taxonomy mapping
+
+Pilot subscriptions are $99–$399/mo depending on plan.
+
+## ShopTranslate (add-on)
+
+ShopTranslate is CatalogIQ's multilingual line, available as an add-on to
+any plan:
+
+- Price: +$79/mo per language, per store.
+- What it does: the merchant's approved listings are translated and
+  localised into another language.
+- Product facts stay identical in every language — product facts read
+  identically in every language.
+- Regulated claims need the merchant's approval per language.
+- The merchant approves each language before it publishes; nothing publishes
+  unapproved.
+- ShopTranslate renews monthly until canceled, at $79/mo per language per
+  store, on the same subscription terms as the plans above.
+- Translations the merchant published or deployed count as consumed work
+  under the refund policy summary below.
+
+## Catalog Studio (scoped engagements)
+
+Catalog Studio is CatalogIQ's scoped-engagement line for one-off work:
+
+- Price: scoped engagements from $999.
+- What it covers, per the homepage: a one-off deep clean or a platform
+  migration — supplier feed cleanup, taxonomy rebuilds, and multi-store
+  field maps.
+- Catalog Studio engagements are scoped in writing before work begins, and
+  run under a written scope with deliverables, milestone pricing, acceptance
+  criteria, and dates.
+- Completed Catalog Studio work and authorized milestones remain payable;
+  any refundable balance comes from the unused, undelivered portion.
+
+## Free sample pack (pilot entry)
+
+- The pilot entry point is a free 25-SKU sample pack.
+- How it works: the merchant requests pilot access, then sends a sample of
+  their supplier sheet. CatalogIQ drafts 25 of the merchant's own SKUs as a
+  free sample pack, so the merchant can judge real output on their real
+  products before subscribing at $99–$399/mo.
+- The sample pack runs inside the merchant's account workspace; no card is
+  required, and no payment is taken at request.
+- Per the terms: the 25-SKU sample pack is free. Requesting or receiving it
+  never starts a subscription, authorizes recurring billing, or requires a
+  paid conversion.
+- Per the privacy page: sample-pack material sent by a merchant who does not
+  subscribe is deleted after the sample is delivered and the follow-up window
+  closes.
+
+## Data ownership
+
+- A merchant's catalog data belongs to that merchant. A merchant's catalog —
+  supplier sheets, product data, images, and store exports — is the
+  merchant's property.
+- Catalog data is used only to produce that merchant's listings.
+- Catalog data is never shared with another merchant, never sold, and never
+  used in CatalogIQ marketing without the merchant's written consent.
+- On cancellation, the merchant can export their full catalog and change log
+  (data is exportable in full on cancellation). House copies of catalog data
+  are then deleted within the window stated in the subscription terms, and
+  store-connection credentials are deleted.
+- Pilot enquiries: pilot requests arrive by email. The pilot request form on
+  the site opens the visitor's own email app; nothing is sent until the
+  visitor presses send there.
+- The homepage listing lab runs entirely in the visitor's browser; entries
+  stay on the visitor's device and are not transmitted.
+
+## Refund and cancellation policy (summary)
+
+Full policy: https://catalogiqhq.com/terms.html — the summary below follows
+the terms page and llms.txt. The subscription agreement a pilot merchant
+signs is the binding document.
+
+- Order of remedy (llms.txt): cure first (correct or re-perform), then
+  service credit, then refund.
+- When a refund may be available: when CatalogIQ is responsible for
+  (a) non-delivery — a paid-for deliverable or service was not provided;
+  (b) material defect — a substantial failure to meet the agreed
+  specifications, including an incorrect product fact introduced by
+  CatalogIQ, that materially affects usability; or (c) a missed promised
+  deadline — a delivery date expressly confirmed in writing was missed for
+  reasons attributable to CatalogIQ.
+- What does not qualify: style preferences, changes in business strategy,
+  poor sales performance, and buyer's remorse.
+- Correction comes first: report a problem to info@catalogiqhq.com
+  identifying the order and the issue. CatalogIQ acknowledges a documented
+  request within 2 business days and provides an assessment or correction
+  plan within 5 business days. For a confirmed defect within CatalogIQ's
+  control, CatalogIQ first corrects or re-performs within a written cure
+  period suited to the scope. If correction fails or cannot reasonably be
+  completed, CatalogIQ offers a service credit or a refund for the affected
+  portion.
+- Eligible refunds are limited to the undelivered or uncured defective
+  portion only, allocated by documented work units (SKUs processed), agreed
+  milestone pricing, or another reasonable allocation disclosed in the order.
+  Fees are earned as services are performed; completed, conforming work
+  remains billable even if the merchant chooses not to use it.
+- Subscriptions: Starter ($99/mo), Growth ($199/mo), Scale ($399/mo), and
+  ShopTranslate ($79/mo per language per store) renew monthly until canceled.
+  Cancellation takes effect at the end of the current paid period, stops all
+  future charges, and is confirmed electronically; canceling never requires
+  a purchase or a sales call. Subscriptions cancel forward, never
+  retroactively: the current paid period is not prorated or refunded merely
+  because the merchant cancels or stops using the service, and disclosed,
+  authorized setup work already performed is nonrefundable. Billing errors,
+  non-delivery, and uncured material failures remain eligible for remedy.
+- Consumed work: work is consumed when actually used — deliverables
+  downloaded and used in the merchant's operations, listings the merchant
+  approved and then published or deployed, and translations the merchant
+  published or deployed. Consumed, conforming work is not refundable because
+  the merchant changed plans, platforms, or suppliers. Consumption does not
+  waive a valid claim for a material defect caused by CatalogIQ. Previewing
+  or downloading a file without using it is not, by itself, consumption.
+- On cancellation: CatalogIQ stops imports and publishing, the merchant
+  exports their full catalog and change log, and house copies are deleted
+  as described in the Privacy page.
+- Payment disputes: the terms ask merchants to contact CatalogIQ first.
+  Filing a chargeback pauses the disputed work while the dispute is reviewed
+  and is answered with the delivery evidence pack; filing a chargeback does
+  not waive any lawful cardholder rights.
+- Refund processing: approved monetary refunds are returned to the original
+  payment method within 10 business days of approval (the merchant's
+  institution may add posting time).
+- Nothing in the policy delays or limits refunds required by applicable law
+  or payment-network rules, and nothing in it excludes rights or remedies
+  that cannot lawfully be waived.
+
+## Frequently asked questions (full FAQ)
+
+The six questions below are the homepage FAQ, reproduced and expanded only
+with facts stated elsewhere on the site (homepage sections, privacy page,
+terms page, and llms.txt).
+
+### What does CatalogIQ actually do?
+It turns supplier spreadsheets into store-ready product listings: normalised
+titles, descriptions, SEO titles and meta, tags, and category mapping for
+your store — delivered as a platform-ready file or published to your
+connected Shopify store after you approve it. Input can come from a
+structured catalog (CSV/XLSX supplier sheets) or be entered manually, and
+plans include refresh runs from your supplier sheets (monthly on Starter,
+weekly on Growth, scheduled with multiple supplier feeds on Scale).
+
+### Will it invent product details?
+No. Every factual attribute — material, dimensions, compatibility,
+certifications — is locked to your supplied data. Missing fields are flagged
+in a completeness report for you to fill, never guessed. Drafting changes
+the wording, never the facts. You remain responsible for the accuracy and
+legality of all product claims in your store, and regulated claims require
+your explicit attestation before publication.
+
+### Which platforms are supported?
+Any platform that imports a product CSV, plus direct store-connect
+publishing for Shopify at pilot. Additional platform field maps are added
+on pilot demand and are only listed on the site once they are real and
+verified. If you connect a store, CatalogIQ uses only the access needed to
+deliver and publish approved listings, and you can revoke that access at any
+time in your own store admin.
+
+### What is ShopTranslate?
+CatalogIQ's multilingual line: your approved listings translated and
+localised into another language for +$79/mo per language, per store. Product
+facts read identically in every language, regulated claims need your
+approval per language, and nothing publishes unapproved. You approve each
+language before it publishes.
+
+### How does the pilot start?
+Request access, then send a sample of your supplier sheet. CatalogIQ drafts
+25 of your own SKUs as a free sample pack so you can judge real output on
+your real products before subscribing at $99–$399/mo. The sample pack runs
+inside your account workspace, no card is required, and no payment is taken
+at request. Requesting or receiving the sample pack never starts a
+subscription or authorizes recurring billing.
+
+### Who owns my catalog data?
+You do. Your catalog is used only to produce your listings — never shared
+with another merchant, never sold, never used in marketing without your
+written consent, and exportable in full if you cancel. On cancellation you
+can export your full catalog and change log; house copies are then deleted
+within the window stated in the subscription terms, and store-connection
+credentials are deleted.
+
+## Pages on this site
+
+- Home — https://catalogiqhq.com/
+  Sections: what CatalogIQ does ("Why CatalogIQ"), the interactive listing
+  lab (workbench), pilot pricing (Starter, Growth, Scale, Catalog Studio,
+  ShopTranslate), the FAQ, pilot access / sample-pack signup, and the
+  founder block.
+- Privacy — https://catalogiqhq.com/privacy.html
+  How CatalogIQ handles merchant catalog data and pilot enquiries: data
+  ownership, store connections, pilot enquiries and sample packs,
+  cancellation exports and deletion, and how this website itself handles
+  visitor input.
+- Terms — https://catalogiqhq.com/terms.html
+  Pilot terms in plain language: what CatalogIQ does, fact lock and merchant
+  responsibility, no outcome guarantees, pilot pricing, refunds and
+  cancellations, and cancellation/data-export rules.
+
+## Contact
+
+- Email: info@catalogiqhq.com
+- Pilot enquiries: info@catalogiqhq.com
+- Site: https://catalogiqhq.com/
+
+© 2026 CatalogIQ, a brand of Apex Grid Engineering PLLC. Pilot service:
+listings are drafted from merchant-supplied product facts and published only
+after merchant approval; merchants remain responsible for confirming all
+product claims before publication.
